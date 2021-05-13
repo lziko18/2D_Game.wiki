@@ -1,9 +1,11 @@
 ### Week 6
+This week we discussed how we're going to implement NPC's and other interactable entities. We're still working on refactoring the player into a state machine. We have to come up with some level designs until next meeting.
 
 ### Week 5
+When running the test stage we found some bugs where the player would get stuck in an animation. After some debugging we found that it would be really tedious to fix every bug one by one so we decided to use a state machine for the player. I started implementing some of the states.
 
 ### Week 4
-
+This week we added some enemies into the game. I programmed one of the enemies. We also discussed build a small test stage for those enemies where the player could interact with them.
 
 ### Week 3
 This week we looked for some assets we might use for the project. Using those, we started to work with the engine and made some samples for the project.
@@ -14,5 +16,5 @@ I started watching some tutorials on godot to get familiar with the engine.
 
 ### Week 1
 This week, we discussed on what topic we should pick. Two ideas were brought up: a game and a compiler. We were more leaning towards the first however because the compiler seemed harder.
-Also I was elected as team and we made our team name "Isekai".
+Also I was elected as team leader and we made our team name "Isekai".
 
