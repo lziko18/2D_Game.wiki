@@ -4,8 +4,7 @@
  During testing I discovered bugs and potential game breaking mechanics so we had to shift the character model into a state machine one to possibly 
  remove such inconsistencies. I also helped in implementing one of the first bosses we designed to make it less predictable.
 ### Week 4
- This week we discussed the players movements and decided on which ones to include and which ones would prove difficult or produce bugs. I implemented a  
- AI for one of the first monster NPC we created and also scouted for more assets we could possibly use in the future. 
+ This week we discussed the players movements and decided on which ones to include and which ones would prove difficult or produce bugs. I implemented a AI for one of the first monster NPC we created and also scouted for more assets we could possibly use in the future. 
 ### Week 3
  During this week everyone was tasked to find proper assets that might be of use for the project. Using some temporary free assets I started to practice on simple movements and skill tests.
 ### Week 2
