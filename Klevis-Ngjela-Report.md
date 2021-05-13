@@ -1,3 +1,13 @@
+### Week5
+
+
+
+
+
+### Week4
+I decided to learn about scene transition where the player enters a specific area.I also added some visual effects for the player when he jumps and fights.
+
+
 ### Week3
 This week I tried to focus on assets that we are going to use. Mostly of time I spend finding them and editing  so we could create animations with them and practice in building game levels or stages.
  
