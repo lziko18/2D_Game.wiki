@@ -1,5 +1,16 @@
+### Week 8
+ By the end of this week we created state machines diagrams of each boss, main character and also some enemies. In addition to that we separated the 
+ world 
+ into regions and decided each one would prioritize on one of them. My region is the Cathedral and since its a smaller region than the others I will also 
+ be implementing state machines for 2 other bosses other than the one I have for my area.
+### Week 7
+ During this week we prepared a ERDiagram for the world, bosses, main character and items and how they would be connected to each other. Moreover we 
+ designed how the full map would look like and how it is going to be traversed by the player, which path should be the main path and which one would 
+ contain boosts to help him by unlocking abilities or items for the main path's boss.
 ### Week 6
- This week was decided that I was going to take part in implementing the state machine for the main character. We decided to split the work between us where each would implement a set of states for the character. I will also make the first sample test for an interactable NPC with a dialog box. Since we decided to add some more game mechanics I had to look for more assets for the game as well.
+ This week was decided that I was going to take part in implementing the state machine for the main character. We decided to split the work between us 
+ where each would implement a set of states for the character. I will also make the first sample test for an interactable NPC with a dialog box. Since we 
+ decided to add some more game mechanics I had to look for more assets for the game as well.
 ### Week 5
  During testing I discovered bugs and potential game breaking mechanics so we had to shift the character model into a state machine one to possibly 
  remove such inconsistencies. I also helped in implementing one of the first bosses we designed to make it less predictable.
