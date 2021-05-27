@@ -1,3 +1,9 @@
+### Week 8
+This week I worked on improving the save system that previously only included saving the position of the player. We will add the state of the player along with some other information on it and the same for the other entities in the world.
+
+### Week 7
+This week we didn't have a meeting with members of the team since some of them were unavailable. Therefore I decided to keep working on the player character by adding some states that were missing like crouching and sliding.
+
 ### Week 6
 This week we discussed how we're going to implement NPC's and other interactable entities. We're still working on refactoring the player into a state machine. We have to come up with some level designs until next meeting.
 
