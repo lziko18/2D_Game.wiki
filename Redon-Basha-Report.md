@@ -1,3 +1,9 @@
+### Week 8
+This week I worked with two enemy NPC's. The first one was inspired by "Zoomer" from Metroid City , it is a wall-crawling enemy that can move in all directions of a platform as long as there is a connected path. It navigates using 4 RayCast2D in all directions that signals him if they are colliding or not, based on their input the AI know if there is cliff or a wall in front of him and change direction. The second one is an Pathfinding enemy , it's AI can navigate through a specific area and can detect collision on it way so he can calculate the best way to go near player. It has a specific range that he can detect player as long as there is no collision between them. If the NPC is near player than it can perform an attack in player directions.
+
+### Week 7
+During this week I finished implementing the state machine for the first boss and created an AI to handle boss movement based from the distance between him and player. I added a more complex move for the boss, it can now jump in the air to shoot a spinning hammer towards player location and when the hammer lands it will immediately teleport at hammer location performing a thrust attack and picking up the hammer. I also added another NPC to the game, this one will be a friendly NPC that can interact with player as it will follow player movement and cheer up if the player pass near them. 
+
 ### Week 6
 This week we worked on implementing the State Machine for the player and the first Boss. I also worked on creating a save and load system for the game. This is the first prototype since the game will be more complex as we are implementing  more NPC and events. The player can save the game when with one the options on the pause menu, it will saves the player characters x an y position and the name of the level were it is currently. Then the player can access the saved data from the main menu choosing load game.
 
