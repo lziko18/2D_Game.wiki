@@ -1,9 +1,3 @@
-### Week 8
-By the end of this week we created state machines diagrams of each boss, main character and also some enemies. In addition to that we separated the world into regions and decided each one would prioritize on one of them. My region is the Cathedral and since its a smaller region than the others I will also be implementing state machines for 2 other bosses other than the one I have for my area.
- 
-### Week 7
-During this week we prepared a ERDiagram for the world, bosses, main character and items and how they would be connected to each other. Moreover we designed how the full map would look like and how it is going to be traversed by the player, which path should be the main path and which one would contain boosts to help him by unlocking abilities or items for the main path's boss.
-
 ### Week 6
 This week we worked on implementing the State Machine for the player and the first Boss. I also worked on creating a save and load system for the game. This is the first prototype since the game will be more complex as we are implementing  more NPC and events. The player can save the game when with one the options on the pause menu, it will saves the player characters x an y position and the name of the level were it is currently. Then the player can access the saved data from the main menu choosing load game.
 
