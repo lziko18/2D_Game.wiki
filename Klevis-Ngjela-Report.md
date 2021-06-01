@@ -1,7 +1,18 @@
+### Week8
+This week I worked in creating a parallex background with four different layers that move with different speed and they loop for a specific pixel distance to create a mirroring effect that goes through all the level. I also worked with improving camera for the player by adding drag margins, limits and smoothing the transition.
+
+
+
+### Week7
+This week I wasn`t available due to some family reasons and I couldn`t join the meetings our team had.
+
+
+### Week6
+I learned about Godot Engine, how the tile set system works.I created many tile sets that we can use in our game and save them as a resource so we can load them in tilemaps to make it easier to create or design levels.
+
+
 ### Week5
-
-
-
+This week I worked with editing the sprite, making them into the sprite sheets.I have divided them frame per frame to create the idea of animation.
 
 
 ### Week4
