@@ -4,7 +4,7 @@ This week I worked in creating a parallex background with four different layers 
 
 
 ### Week7
-This week I wasn`t available due to some family reasons and I couldn`t join the meetings our team had.
+`This week I was not available due to some family reasons and I couldn`t join the meetings our team had.`
 
 
 ### Week6
