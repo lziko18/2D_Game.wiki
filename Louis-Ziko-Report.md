@@ -1,3 +1,6 @@
+### Week 9
+This week I finished the save system. I also added some more actions to the player which we weren't sure whether we wanted to add or not.
+
 ### Week 8
 This week I worked on improving the save system that previously only included saving the position of the player. We will add the state of the player along with some other information on it and the same for the other entities in the world.
 
