@@ -1,3 +1,6 @@
+### Week 9
+During this week I worked with a different boss NPC. This boss was inspired by Hollow Knight's "False champion". It has 3 different attacks , a melee attack , a ranged attack and a shockwave attack. I am implementing his state machine and creating his AI to interact with the player. Also I worked with level design to create more depth in the game by using more layer in the environment and creating hidden areas around the map to make the game more rewarding for exploring.
+
 ### Week 8
 This week I worked with two enemy NPC's. The first one was inspired by "Zoomer" from Metroid City , it is a wall-crawling enemy that can move in all directions of a platform as long as there is a connected path. It navigates using 4 RayCast2D in all directions that signals him if they are colliding or not, based on their input the AI know if there is cliff or a wall in front of him and change direction. The second one is an Pathfinding enemy , it's AI can navigate through a specific area and can detect collision on it way so he can calculate the best way to go near player. It has a specific range that he can detect player as long as there is no collision between them. If the NPC is near player than it can perform an attack in player directions.
 
