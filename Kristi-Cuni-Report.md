@@ -1,3 +1,5 @@
+### Week 9
+ This week I worked on concept for the Stone Golem, his attack patterns and states. Also we decided to fully complete the enchanted forest before moving on to any other region so I will be doing level design for the enchanted forest as well.
 ### Week 8
  By the end of this week we created state machines diagrams of each boss, main character and also some enemies. In addition to that we separated the 
  world 
