@@ -1,3 +1,15 @@
+### Week 7
+This week, I focused on resolving problems and making minor modifications to the level design to make it more realistic and also helping my teammates with some of their problems.
+
+### Week 6
+This week I discovered Godot Engine and how the tile set system functions. I made a number of tile sets that we can use in our game and saved them as a resource so that we can load them into tilemaps to make creating and designing levels easier.
+
+### Week 5
+This week, I focused on revising the sprite and converting them to sprite sheets. To create the illusion of animation, I separated them into frames.
+
+### Week 4 
+This week I studied  scene transitions, which occur when the player reaches a given region. When the player jumps and fights, I incorporated some visual effects.
+
 ### Week 3
 This week I tried to focus on assets that we are going to use.I found some and I selected some materials which can help me doing the animations and and building the game stages.
 
