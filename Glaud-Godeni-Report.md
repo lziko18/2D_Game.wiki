@@ -1,3 +1,7 @@
+### Week 8
+This week, I worked on a parallex background with four separate layers that move at varying speeds and loop for a set pixel distance to produce a reflecting effect that spans the whole level. I also worked on making the player's camera better by adding drag margins, limitations, and smoothing the transition.
+
+
 ### Week 7
 This week, I focused on resolving problems and making minor modifications to the level design to make it more realistic and also helping my teammates with some of their problems.
 
